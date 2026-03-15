@@ -1,0 +1,31 @@
+.links{
+    background-color: green;
+    color:  blue;
+    
+}
+
+.txt1{
+    color: blue;
+}
+
+.txt2{
+    color: violet;
+}
+
+.links a{
+    color: red;
+}
+
+.txt3
+{
+    background-color: aqua;
+}
+
+.txt3 a{
+    color: blueviolet;
+    background-color: beige;
+}
+
+.txt4{
+    background-color: gray;
+}
